@@ -53,6 +53,9 @@ TagManager:
   - name: Character
     uniqueID: 560611127
     locked: 0
+  - name: Frente
+    uniqueID: 2933584483
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []
