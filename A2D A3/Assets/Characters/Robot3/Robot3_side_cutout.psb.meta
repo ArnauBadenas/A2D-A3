@@ -111,22 +111,13 @@ ScriptedImporter:
     spriteBone:
     - name: gorro
       guid: e6f780237ee8d714db301d098bddc9c9
-      position: {x: 61.323654, y: 7.1226807, z: 0}
-      rotation: {x: 0, y: 0, z: 0.79682434, w: 0.6042111}
-      length: 102.83457
+      position: {x: 61.32361, y: 7.1226807, z: 0}
+      rotation: {x: 0, y: 0, z: 0.79682434, w: 0.60421103}
+      length: 102.83459
       parentId: -1
       color:
         serializedVersion: 2
         rgba: 4294902015
-    - name: cuello
-      guid: 70013ca4ffe900e4c9fbb5402ab85c37
-      position: {x: 63.846558, y: -105.14145, z: 0}
-      rotation: {x: 0, y: 0, z: 0.70710653, w: 0.7071071}
-      length: 25.227901
-      parentId: -1
-      color:
-        serializedVersion: 2
-        rgba: 4294967040
     spriteOutline: []
     vertices:
     - position: {x: 32.784, y: 0.25600052}
@@ -427,8 +418,8 @@ ScriptedImporter:
     - name: cabeza
       guid: ab1f73ebacffeb34eaff627bc54194ff
       position: {x: 55.846573, y: 1.0864563, z: 0}
-      rotation: {x: 0, y: 0, z: 0.71727747, w: 0.6967877}
-      length: 87.072754
+      rotation: {x: 0, y: 0, z: 0.7172775, w: 0.69678766}
+      length: 87.07276
       parentId: -1
       color:
         serializedVersion: 2
@@ -731,8 +722,8 @@ ScriptedImporter:
     - name: cabeza
       guid: ab1f73ebacffeb34eaff627bc54194ff
       position: {x: 25.22791, y: 0.000001116406, z: 0}
-      rotation: {x: 0, y: 0, z: 0.014488864, w: 0.99989504}
-      length: 87.072754
+      rotation: {x: 0, y: 0, z: 0.014488948, w: 0.99989504}
+      length: 87.07276
       parentId: 0
       color:
         serializedVersion: 2
@@ -1044,8 +1035,8 @@ ScriptedImporter:
     - name: cabeza
       guid: ab1f73ebacffeb34eaff627bc54194ff
       position: {x: 25.22791, y: 0.0000014740197, z: 0}
-      rotation: {x: 0, y: 0, z: 0.014488864, w: 0.99989504}
-      length: 87.072754
+      rotation: {x: 0, y: 0, z: 0.014488948, w: 0.99989504}
+      length: 87.07276
       parentId: 1
       color:
         serializedVersion: 2
@@ -3958,7 +3949,7 @@ ScriptedImporter:
     - name: cabeza
       guid: ab1f73ebacffeb34eaff627bc54194ff
       position: {x: 25.227915, y: 0.000004620155, z: 0}
-      rotation: {x: 0, y: 0, z: 0.014488879, w: 0.99989504}
+      rotation: {x: 0, y: 0, z: 0.014488934, w: 0.99989504}
       length: 87.07278
       parentId: 3
       color:
@@ -3966,8 +3957,8 @@ ScriptedImporter:
         rgba: 4294901760
     - name: gorro
       guid: e6f780237ee8d714db301d098bddc9c9
-      position: {x: 87.07278, y: 0.00007621649, z: 0}
-      rotation: {x: 0, y: 0, z: 0.12183036, w: 0.99255097}
+      position: {x: 87.07278, y: 0.00010672126, z: 0}
+      rotation: {x: 0, y: 0, z: 0.12183041, w: 0.99255097}
       length: 102.8346
       parentId: 4
       color:
@@ -4003,7 +3994,7 @@ ScriptedImporter:
     - name: pierna
       guid: f6ae66c4ece865d48b38c835561ef724
       position: {x: -4.6093955, y: 38.01021, z: 0}
-      rotation: {x: 0, y: -0, z: 0.99997765, w: 0.0066926735}
+      rotation: {x: 0, y: -0, z: 0.99997765, w: 0.006692674}
       length: 66.86581
       parentId: 0
       color:
@@ -4012,7 +4003,7 @@ ScriptedImporter:
     - name: pierna baja
       guid: 561b599cc710afa40b1aa6e2495eefc7
       position: {x: 66.8658, y: -0.0000040116406, z: 0}
-      rotation: {x: 0, y: 0, z: 0.005872072, w: 0.99998283}
+      rotation: {x: 0, y: 0, z: 0.0058720727, w: 0.99998283}
       length: 61.837288
       parentId: 9
       color:
@@ -4034,7 +4025,7 @@ ScriptedImporter:
         width: 114
         height: 111
       spriteId: af407118a70d9f44a9cb0c01d19871fc
-      bones: 0500000003000000
+      bones: 05000000
       parentGroup: 0
       order: 0
     - spritePosition:
