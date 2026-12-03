@@ -6675,6 +6675,10 @@ PrefabInstance:
       propertyPath: m_ConstrainProportionsScale
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: -4066496328233455026, guid: 00452e63b0f45c44bb84fafe1e209f9f, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: -3532850971488354474, guid: 00452e63b0f45c44bb84fafe1e209f9f, type: 3}
       propertyPath: m_SortingLayer
       value: 4
@@ -6699,6 +6703,10 @@ PrefabInstance:
       propertyPath: m_SortingLayerID
       value: 560611127
       objectReference: {fileID: 0}
+    - target: {fileID: 5712796443771486531, guid: 00452e63b0f45c44bb84fafe1e209f9f, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5838552553471336640, guid: 00452e63b0f45c44bb84fafe1e209f9f, type: 3}
       propertyPath: m_SortingLayer
       value: 4
@@ -6707,6 +6715,14 @@ PrefabInstance:
       propertyPath: m_SortingLayerID
       value: 560611127
       objectReference: {fileID: 0}
+    - target: {fileID: 7882207247458238174, guid: 00452e63b0f45c44bb84fafe1e209f9f, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8904604926173577850, guid: 00452e63b0f45c44bb84fafe1e209f9f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 5.30541
+      objectReference: {fileID: 0}
     - target: {fileID: 8921898270035434140, guid: 00452e63b0f45c44bb84fafe1e209f9f, type: 3}
       propertyPath: m_SortingLayer
       value: 4
@@ -6714,6 +6730,14 @@ PrefabInstance:
     - target: {fileID: 8921898270035434140, guid: 00452e63b0f45c44bb84fafe1e209f9f, type: 3}
       propertyPath: m_SortingLayerID
       value: 560611127
+      objectReference: {fileID: 0}
+    - target: {fileID: 9209197510875578113, guid: 00452e63b0f45c44bb84fafe1e209f9f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9906269
+      objectReference: {fileID: 0}
+    - target: {fileID: 9209197510875578113, guid: 00452e63b0f45c44bb84fafe1e209f9f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.1365957
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
