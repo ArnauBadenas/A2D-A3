@@ -6537,8 +6537,6 @@ PlayableDirector:
     value: {fileID: 589125009}
   - key: {fileID: 6829433219258466265, guid: 0b42b1b2a2f6079458b2ea12ac8f4597, type: 2}
     value: {fileID: 663151405}
-  - key: {fileID: 2159443467922178948, guid: 0b42b1b2a2f6079458b2ea12ac8f4597, type: 2}
-    value: {fileID: 0}
   m_ExposedReferences:
     m_References: []
 --- !u!1 &1008599511
