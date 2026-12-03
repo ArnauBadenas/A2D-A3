@@ -325,7 +325,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8653719598885068355, guid: bde79e1b116eeb24e9bd3f93a8c38ad5, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -7552582706839291426, guid: bde79e1b116eeb24e9bd3f93a8c38ad5, type: 3}
       propertyPath: m_LocalScale.x
@@ -6691,6 +6691,12 @@ PlayableDirector:
     value: {fileID: 1712126693}
   - key: {fileID: 3868169955174431810, guid: 0b42b1b2a2f6079458b2ea12ac8f4597, type: 2}
     value: {fileID: 1712126692}
+  - key: {fileID: 7136531944906525241, guid: 0b42b1b2a2f6079458b2ea12ac8f4597, type: 2}
+    value: {fileID: 1707920375}
+  - key: {fileID: 7943455552752947272, guid: 0b42b1b2a2f6079458b2ea12ac8f4597, type: 2}
+    value: {fileID: 875911105}
+  - key: {fileID: 6744700200592905971, guid: 0b42b1b2a2f6079458b2ea12ac8f4597, type: 2}
+    value: {fileID: 1707920372}
   m_ExposedReferences:
     m_References: []
 --- !u!1 &1008599511
