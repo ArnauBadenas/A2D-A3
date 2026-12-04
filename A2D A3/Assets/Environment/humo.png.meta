@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 2754f79fbc7b02e498f62790b091f273
+guid: 6c6328c08f96d334195526dbae6094fb
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -11,9 +11,6 @@ TextureImporter:
   - first:
       213: 2919989209746359688
     second: humo_2
-  - first:
-      213: 5209436978485518729
-    second: humo_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -112,10 +109,10 @@ TextureImporter:
       name: humo_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1363
-        width: 572
-        height: 237
+        x: 875
+        y: 960
+        width: 185
+        height: 154
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -134,10 +131,10 @@ TextureImporter:
       name: humo_1
       rect:
         serializedVersion: 2
-        x: 614
-        y: 1483
-        width: 165
-        height: 117
+        x: 1539
+        y: 805
+        width: 868
+        height: 499
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -156,10 +153,10 @@ TextureImporter:
       name: humo_2
       rect:
         serializedVersion: 2
-        x: 935
-        y: 1278
-        width: 275
-        height: 322
+        x: 298
+        y: 60
+        width: 1071
+        height: 765
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -170,28 +167,6 @@ TextureImporter:
       bones: []
       spriteID: 885c7ea27b2e58820800000000000000
       internalID: 2919989209746359688
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: humo_3
-      rect:
-        serializedVersion: 2
-        x: 1023
-        y: 1064
-        width: 83
-        height: 118
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 981e966c453ab4840800000000000000
-      internalID: 5209436978485518729
       vertices: []
       indices: 
       edges: []
@@ -213,7 +188,6 @@ TextureImporter:
       humo_0: 5192284553121303167
       humo_1: -4641346904050845260
       humo_2: 2919989209746359688
-      humo_3: 5209436978485518729
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
