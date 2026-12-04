@@ -44,6 +44,9 @@ TagManager:
   - name: Fondo
     uniqueID: 2268915561
     locked: 0
+  - name: Humo
+    uniqueID: 3647612057
+    locked: 0
   - name: Segundo plano
     uniqueID: 788585339
     locked: 0
